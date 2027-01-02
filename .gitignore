@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+
+# Secrets
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Build output
+bin/
+obj/
+dist/
+
+# Temporary files
+*.tmp
+*.bak
+
+# IDE files
+.vscode/
